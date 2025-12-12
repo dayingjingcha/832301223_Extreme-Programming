@@ -1,0 +1,26 @@
+/* 自定义样式补充 */
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .header .display-5 {
+        font-size: 1.8rem;
+    }
+
+    .contact-card {
+        margin-bottom: 1rem;
+    }
+}
+
+/* 加载动画 */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.contact-card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* 悬停效果增强 */
+.contact-card:hover .contact-photo {
+    transform: scale(1.1
